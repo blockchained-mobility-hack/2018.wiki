@@ -7,6 +7,7 @@
 
 ## Main DAHO.AM Conference
 
-* For information about the larger DAHO.AM world make sure to check out the main site [daho.am](daho.am).
+* For information about the larger DAHO.AM world make sure to check out the main site [DAHO.AM](DAHO.AM).
 
-* Don't forget hacker teams who make it all the way through the weekend and present their projects will get a free ticket to DAHO.AM (399 Euro Value!) So stay and hack the nights away with us!
+* Don't forget hacker teams who make it all the way through the weekend and present their projects will get a free ticket to DAHO.AM (399 Euro Value!) 
+* So keep focused and hack the nights away with us!
