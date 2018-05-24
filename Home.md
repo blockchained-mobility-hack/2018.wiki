@@ -4,4 +4,4 @@ Included in this Wiki you'll find information to kick-start your hackathon weeke
 
 We will be updating this Wiki continually so check back frequently.
 
-![alt text](2018/images/Navigate_to_Wiki.png)
+![alt text](2018/images/Navigate_to_Wiki.jpg)
