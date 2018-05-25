@@ -1,4 +1,10 @@
-Welcome to the Blockchained Mobility Hackathon @DAHO.AM! 
+Welcome to the Blockchained Mobility Hackathon @DAHO.AM!
+
+First things first, did you already request and confirm your github membership in the Blockchained Mobility Hackathon organization? If not please do so before continuing. Click here to go back.
+
+This will automatically empower you with the privilege to create and edit hackathon code repositories and organize your team.
+
+After you've done this check out the topics in the navigation bar of this wiki.  We've assembled a lot of good resources on our major DLT's for the hackathon, (Ethereum and IOTA) as well as all the main organizational information that you'll need for making the most of your hackathon weekend.
 
 We will be updating this Wiki continually so check back frequently.
 
