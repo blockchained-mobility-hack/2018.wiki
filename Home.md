@@ -1,6 +1,8 @@
 # Welcome to the Blockchained Mobility Hackathon @DAHO.AM!
 
-On this wiki you will find every information you need to know in order to have a successful hackathon weekend! So take your time and read threw it carefully. In detail you find the agenda of this hackathon, some information on how to register and set up your profile for the Blockchained Mobility Hackathon organization, some information about the proposed distributed ledger technoligies of IOTA and Ethereum, the important hackathon rules and much more.
+On this wiki you will find every information you need to know in order to have a successful hackathon weekend! So take your time and read threw it carefully. 
+
+In detail you find the agenda of this hackathon, some information on how to register and set up your profile for the Blockchained Mobility Hackathon organization, some information about the proposed distributed ledger technoligies of IOTA and Ethereum, the important hackathon rules and much more.
 
 ## Step 1
 First things first, did you already request and confirm your github membership in the Blockchained Mobility Hackathon organization? If not please do so before continuing. Click [here](https://github.com/blockchained-mobility-hack/2018/blob/master/README.md) to go back.
