@@ -6,6 +6,18 @@ In detail you find the agenda of this hackathon, some information on how to regi
 
 The most important task before you start hacking is to make sure that you are correctly registered to the Blockchained Mobility Hackathon organization. Therefore follow the instructions on [chapter 1.1](https://github.com/blockchained-mobility-hack/2018/wiki/1.1-Register-for-the-Blockchained-Mobility-Organization).
 
+## Social Media
+
+* Twitter & Instagram Hashtags: #dahoam18 #BMH2018
+* On Instagram tag [dahoam.conference](https://www.instagram.com/dahoam.conference/) in your posts
+* Follow the DAHO.AM team: [@daho_am](https://twitter.com/daho_am)
+
+## Main DAHO.AM Conference
+
+* For information about the larger DAHO.AM world make sure to check out the main site [DAHO.AM](DAHO.AM).
+
+* Don't forget hacker teams who make it all the way through the weekend and present their projects will get a free ticket to DAHO.AM (399 Euro Value!) So keep on hacking!
+
 
 
 
