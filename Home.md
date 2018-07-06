@@ -9,6 +9,7 @@ The most important task before you start hacking is to make sure that you are co
 ## Social Media
 
 * Twitter & Instagram Hashtags: #dahoam18 #BMH2018
+* Twitter handles for the team: [@datarella](https://twitter.com/Datarella), [@VitoVentures](https://twitter.com/vitoventures?lang=en) and [@CrowdstartCoin](https://twitter.com/CrowdstartCoin)
 * On Instagram tag [dahoam.conference](https://www.instagram.com/dahoam.conference/) in your posts
 * Follow the DAHO.AM team: [@daho_am](https://twitter.com/daho_am)
 
@@ -17,7 +18,6 @@ The most important task before you start hacking is to make sure that you are co
 * For information about the larger DAHO.AM world make sure to check out the main site [DAHO.AM](DAHO.AM).
 
 * Don't forget hacker teams who make it all the way through the weekend and present their projects will get a free ticket to DAHO.AM (399 Euro Value!) So keep on hacking!
-
 
 
 
