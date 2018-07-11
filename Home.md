@@ -29,12 +29,13 @@ If you haven't already done so go to [the main readme](https://github.com/blockc
 Join the Slack Group: 
 
 ## Form a Team
-* Once you've decided on a team you can officially set the membership my forming a team as a daughter team under your track of choice.
+* Once you've decided on a team you can officially set the membership my forming a team as a daughter team under your track of choice. Here is how you do it: [Create and sign up for teams](https://github.com/blockchained-mobility-hack/2018/wiki/1.2-Create-and-sign-up-for-teams)
 
 ## Create a Repository For Your Team's Code
-* Create a repo under your personal GitHub Account, initialize it with an [open source license](https://opensource.org/licenses).
+* Create a repo under the Blockchained Mobility Hackathon organization, initialize it with an [open source license](https://opensource.org/licenses).
 * Assign your repo to your team
 * Authorize your team members as maintainers for the repo.
+* Here is how you do it: [Create GitHub Repository & add it to your team](https://github.com/blockchained-mobility-hack/2018/wiki/1.2-Create-and-sign-up-for-teams#create-repository--add-it-to-your-team)
 
 ## Put your project under git control locally & remotely
 * If you've never used git before do this [tutorial](https://try.github.io/levels/1/challenges/1) in advance of the hackathon.
