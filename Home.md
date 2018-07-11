@@ -6,12 +6,6 @@ In detail you find the agenda of this hackathon, some information on how to regi
 
 The most important task before you start hacking is to make sure that you are correctly registered to the Blockchained Mobility Hackathon organization. Therefore follow the instructions on [chapter 1.1](https://github.com/blockchained-mobility-hack/2018/wiki/1.1-Register-for-the-Blockchained-Mobility-Organization).
 
-## Main DAHO.AM Conference
-
-* For information about the larger DAHO.AM world make sure to check out the main site [DAHO.AM](DAHO.AM).
-
-* Don't forget hacker teams who make it all the way through the weekend and present their projects will get a free ticket to DAHO.AM (399 Euro Value!) So keep on hacking!
-
 ## Prerequisites 
 
 In order to take part in the hackathon, form teams, store code and participate in discussions you need to be a member of the Blockchained Mobility Hackathon GitHub Organization. 
@@ -22,11 +16,6 @@ If you haven't already done so go to [the main readme](https://github.com/blockc
 
 * [Smart Mobility Services Track](https://github.com/blockchained-mobility-hack/2018/wiki/2.0-Proposed-Tracks#1-smart-mobility-services-track)
 * [Smart Interoperable Infrastructure Track](https://github.com/blockchained-mobility-hack/2018/wiki/2.0-Proposed-Tracks#2-smart-interoperable-infrastructure-track)
-
-## Discuss, Debate, Post Ideas
-* Teams can be formed around an idea before or after the Hackathon. Teams must, however, choose a track. Choosing one track or the other does not limit your team in any way. Tracks are simply there to help you orient yourself and choose an interesting problem to work on.
-
-Join the Slack Group: 
 
 ## Form a Team
 * Once you've decided on a team you can officially set the membership my forming a team as a daughter team under your track of choice. Here is how you do it: [Create and sign up for teams](https://github.com/blockchained-mobility-hack/2018/wiki/1.2-Create-and-sign-up-for-teams)
@@ -42,6 +31,8 @@ Join the Slack Group:
 
 ## Communication / Slack
 
+Teams can be formed around an idea before or after the Hackathon. Teams must, however, choose a track. Choosing one track or the other does not limit your team in any way. Tracks are simply there to help you orient yourself and choose an interesting problem to work on.
+
 We have created a Slack-channel in order to communicate with the Hackathon-Team.
 
 Here is a general invite where you can join the Slack channel [blockchainedmobility.slack.com](https://join.slack.com/t/blockchainedmobility/shared_invite/enQtMzg3MzQ2NzM5MzY3LWQ3NjE1N2U4ODY1YTY5M2M5YTUwYmZjNjYyZDUzZmY5ZTQ0YWEyNzIyYWFiY2E0NjMyMzdlODE2MTA1MmEzMzI).
@@ -56,6 +47,11 @@ Here is a general invite where you can join the Slack channel [blockchainedmobil
 * On Instagram tag [dahoam.conference](https://www.instagram.com/dahoam.conference/) in your posts
 * Follow the DAHO.AM team: [@daho_am](https://twitter.com/daho_am)
 
+## Main DAHO.AM Conference
+
+* For information about the larger DAHO.AM world make sure to check out the main site [DAHO.AM](DAHO.AM).
+
+* Don't forget hacker teams who make it all the way through the weekend and present their projects will get a free ticket to DAHO.AM (399 Euro Value!) So keep on hacking!
 
 
 
