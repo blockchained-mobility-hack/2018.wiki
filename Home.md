@@ -20,8 +20,8 @@ If you haven't already done so go to [the main readme](https://github.com/blockc
 
 ## Navigate to Check out The Tracks
 
-* [Mobility Protocol Track](https://github.com/orgs/blockchained-mobility-hack/teams/mobility-protocol-track)
-* [Interface Connection Track](https://github.com/orgs/blockchained-mobility-hack/teams/interface-connection-track)
+* [Smart Mobility Services Track](https://github.com/blockchained-mobility-hack/2018/wiki/2.0-Proposed-Tracks#1-smart-mobility-services-track)
+* [Smart Interoperable Infrastructure Track](https://github.com/blockchained-mobility-hack/2018/wiki/2.0-Proposed-Tracks#2-smart-interoperable-infrastructure-track)
 
 ## Discuss, Debate, Post Ideas
 * Teams can be formed around an idea before or after the Hackathon. Teams must, however, choose a track. Choosing one track or the other does not limit your team in any way. Tracks are simply there to help you orient yourself and choose an interesting problem to work on.
