@@ -38,7 +38,7 @@ We have created a Slack-channel in order to communicate with the Hackathon-Team.
 Here is a general invite where you can join the Slack channel [blockchainedmobility.slack.com](https://join.slack.com/t/blockchainedmobility/shared_invite/enQtMzg3MzQ2NzM5MzY3LWQ3NjE1N2U4ODY1YTY5M2M5YTUwYmZjNjYyZDUzZmY5ZTQ0YWEyNzIyYWFiY2E0NjMyMzdlODE2MTA1MmEzMzI).
 
 ## Review the Hackathon Rules 
-* Make sure to review the [Hackathon rules](https://github.com/blockchained-mobility-hack/2018/wiki/5.0-Hackathon-Rules) before the beginning of the event.
+* Make sure to review the [Rules](https://github.com/blockchained-mobility-hack/2018/wiki/5.0-Rules) before the beginning of the event.
 
 ## Social Media
 
