@@ -14,8 +14,8 @@ If you haven't already done so go to [the main readme](https://github.com/blockc
 
 ## Navigate to Check out The Tracks
 
-* [Smart Mobility Services Track](https://github.com/blockchained-mobility-hack/2018/wiki/2.0-Proposed-Tracks#1-smart-mobility-services-track)
-* [Smart Interoperable Infrastructure Track](https://github.com/blockchained-mobility-hack/2018/wiki/2.0-Proposed-Tracks#2-smart-interoperable-infrastructure-track)
+* [Smart Mobility Services Track](https://github.com/blockchained-mobility-hack/2018/wiki/3.0-Tracks#1-smart-mobility-services-track)
+* [Smart Interoperable Infrastructure Track](https://github.com/blockchained-mobility-hack/2018/wiki/3.0-Tracks#2-smart-interoperable-infrastructure-track)
 
 ## Form a Team
 * Once you've decided on a team you can officially set the membership my forming a team as a daughter team under your track of choice. Here is how you do it: [Create and sign up for teams](https://github.com/blockchained-mobility-hack/2018/wiki/1.2-Create-and-sign-up-for-teams)
