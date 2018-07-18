@@ -42,7 +42,7 @@ Here is a general invite where you can join the Slack channel [blockchainedmobil
 
 ## Social Media
 
-* Twitter & Instagram Hashtags: #dahoam18 #BMH2018
+* Twitter & Instagram Hashtags: #dahoam18 #bmhack2018
 * Twitter handles for the team: [@datarella](https://twitter.com/Datarella), [@VitoVentures](https://twitter.com/vitoventures?lang=en) and [@CrowdstartCoin](https://twitter.com/CrowdstartCoin)
 * On Instagram tag [dahoam.conference](https://www.instagram.com/dahoam.conference/) in your posts
 * Follow the DAHO.AM team: [@daho_am](https://twitter.com/daho_am)
