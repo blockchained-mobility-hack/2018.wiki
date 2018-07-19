@@ -6,6 +6,10 @@ In detail you find the agenda of this hackathon, some information on how to regi
 
 The most important task before you start hacking is to make sure that you are correctly registered to the Blockchained Mobility Hackathon organization. Therefore follow the instructions on [chapter 1.1](https://github.com/blockchained-mobility-hack/2018/wiki/1.1-Register-for-the-Blockchained-Mobility-Organization).
 
+# Hackathon Location
+Wayra Germany GmbH
+Address: Kaufingerstraße 15, 80331 München
+
 ## Prerequisites 
 
 In order to take part in the hackathon, form teams, store code and participate in discussions you need to be a member of the Blockchained Mobility Hackathon GitHub Organization. 
@@ -52,6 +56,5 @@ Here is a general invite where you can join the Slack channel [blockchainedmobil
 * For information about the larger DAHO.AM world make sure to check out the main site [DAHO.AM](DAHO.AM).
 
 * Don't forget hacker teams who make it all the way through the weekend and present their projects will get a free ticket to DAHO.AM (399 Euro Value!) So keep on hacking!
-
 
 
